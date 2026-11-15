@@ -165,25 +165,27 @@ body {
 }
 
 footer {
+    display: flex;
+    flex-direction: column;
     background-color: #3a3a3a;
     color: #ffffff;
     min-height: 250px;
     width: 100%;
-    min-height: 477px;
     flex-shrink: 0;
     font-family: "Montserrat";
 }
 
 .footer__container {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 477px minmax(0, 1fr);
+    column-gap: 20px;
+    align-items: start;
 
     max-width: 1279px;
     width: 100%;
     margin: 0 auto;
     padding-top: 70px;
-    margin-bottom: 50px;
+    margin-bottom: 35px;
 }
 
 .subscribe__form {
@@ -194,27 +196,24 @@ footer {
     font-size: 24px;
     font-weight: 400;
     min-width: 0;
-    flex: 0 0 477px
 }
 
 .subscribe__button {
     display: flex;
-    flex-direction: row;
     justify-content: space-between;
     align-items: center;
     background-color: #ffffff;
     padding: 8px;
     border-radius: 8px;
     width: 100%;
-    max-width: 100%;
-    height: 51px;
+    height: 52px;
     font-size: 18px;
 }
 
 .subscribe__button input {
     flex: 1;
     min-width: 0;
-    padding-left: 15px;
+    padding: 0 15px;
     outline: none;
     border-right: 1px solid #000;
     height: 18px;
@@ -227,7 +226,6 @@ footer {
 .subscribe__button button {
     border: none;
     background: transparent;
-    min-height: 52px;
     padding: 0 15px;
     font-size: 18px;
     font-weight: 500;
@@ -238,10 +236,8 @@ footer {
     flex-direction: column;
     align-items: flex-start;
     justify-self: end;
-       
+
     gap: 20px;
-    flex: 1;
-    margin-left: auto;
     font-size: 19px;
     font-weight: 400;
 }
@@ -250,7 +246,8 @@ footer {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    text-align: left;
+    margin: 0;
+    padding: 0;
     gap: 8px;
     list-style: none;
 }
@@ -259,9 +256,11 @@ footer {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 20px;
+    gap: 15px;
     font-size: 20px;
     font-weight: 400;
+    margin-top: auto;
+    margin-bottom: 40px;
 }
 
 .footer__line-element {
@@ -276,7 +275,6 @@ footer {
 }
 
 .footer__info {
-    flex: 1;
     font-size: 18px;
     font-weight: 400;
 }
@@ -288,4 +286,62 @@ footer {
 
 .footer__info p {
     padding-top: 10px;
+}
+
+.modal__overlay {
+    position: fixed;
+
+    z-index: 10;
+    inset: 0;
+
+    background-color: rgba(81, 75, 75, 0.5);
+}
+
+.modal__container {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 20px;
+    z-index: 20;
+
+    font-size: 30px;
+    font-weight: 600;
+
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 5%;
+    width: 33%;
+}
+
+.modal__filed {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.modal__input {
+    border-radius: 15px;
+    height: 40px;
+    font-size: 25px;
+    padding: 15px;
+}
+
+.modal__submit {
+    border-radius: 25px;
+    height: 40px;
+    width: 150px;
+    font-size: 25px;
+    font-weight: 600;
+    font-size: 25px;
+}
+
+.modal__submit-container {
+    display: flex;
+    align-self: center;
+    margin-bottom: 20px;
 }
