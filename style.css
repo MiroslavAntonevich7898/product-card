@@ -152,7 +152,7 @@ body {
     margin-bottom: 50px;
 }
 
-.registration_trigger {
+.open__modal_btn {
     border-width: 3px;
     background-color: whitesmoke;
     color: rgb(7, 133, 108);
@@ -290,11 +290,12 @@ footer {
 
 .modal__overlay {
     position: fixed;
+    
 
     z-index: 10;
     inset: 0;
 
-    background-color: rgba(81, 75, 75, 0.5);
+    background-color: rgba(69, 67, 67, 0.5);
 }
 
 .modal__container {
@@ -303,7 +304,6 @@ footer {
     justify-content: flex-start;
     gap: 20px;
     z-index: 20;
-
     font-size: 30px;
     font-weight: 600;
 
@@ -314,7 +314,9 @@ footer {
 
     background-color: #ffffff;
     padding: 40px;
-    border-radius: 5%;
+    padding-top: 15px;
+    padding-bottom: 30px;
+    border-radius: 25px;
     width: 33%;
 }
 
@@ -331,17 +333,36 @@ footer {
     padding: 15px;
 }
 
-.modal__submit {
+.modal__submit_btn {
     border-radius: 25px;
     height: 40px;
     width: 150px;
     font-size: 25px;
-    font-weight: 600;
+    font-weight: 500;
     font-size: 25px;
+    border: none;
+
 }
 
 .modal__submit-container {
     display: flex;
     align-self: center;
-    margin-bottom: 20px;
+    padding-top: 10px;
+}
+
+.modal__close_btn { 
+display: flex;
+justify-content: flex-end;}
+
+.modal__close_btn button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   width: 35px;
+   height: 35px;
+aspect-ratio: 1/1;    
+border-radius: 50%;
+    border: none;
+font-weight: 500;
+font-size: medium;
 }
